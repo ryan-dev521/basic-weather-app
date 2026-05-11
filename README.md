@@ -4,6 +4,12 @@ A responsive weather forecast web app built with **React**, **Vite**, and **Tail
 
 ---
 
+## Live Demo
+
+https://ry-weather-app-nu.vercel.app
+
+---
+
 ## ✨ Features
 
 - 🌎 Search and select major U.S. cities
